@@ -1,7 +1,7 @@
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import Bento from './components/Bento'
-import VideoMosaic from './components/VideoMosaic'
+import SofiaShowcase from './components/SofiaShowcase'
 import Projects from './components/Projects'
 import PhotoReel from './components/PhotoReel'
 import Contact from './components/Contact'
@@ -10,8 +10,8 @@ import { useEffect, useState } from 'react'
 import { useReveal } from './hooks/useReveal'
 import './App.css'
 
-// Every click anywhere swaps the whole site's typeface (all text shares
-// --font-display via --font-ui).
+// Every click anywhere swaps --font-display, which only the titles use. The
+// subtitles and body stay on the fixed --font-ui face.
 const FONTS = [
   "'Inter Tight', ui-sans-serif, system-ui, sans-serif",
   "'Bricolage Grotesque', sans-serif",
@@ -20,7 +20,7 @@ const FONTS = [
   "'Playfair Display', serif",
 ]
 
-const NEEDED = 3 // clicks anywhere before the page unlocks
+const NEEDED = 1 // clicks anywhere before the page unlocks
 
 function App() {
   useReveal()
@@ -51,7 +51,7 @@ function App() {
       <main className="stack">
         <Hero />
         <Bento />
-        <VideoMosaic />
+        <SofiaShowcase />
         <Projects />
         <PhotoReel />
         <Contact />

@@ -8,7 +8,7 @@ export const projects = [
   {
     title: 'Sofia',
     description:
-      'Built at the end of my studies. It grew into a real product, and I am now raising funds for it.',
+      'An LLM agent over a knowledge graph you own: chat with your browsing as verifiable context. Built end to end, now raising.',
     url: 'https://sofia.intuition.box/',
     logo: sofiaLogo,
   },

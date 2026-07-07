@@ -66,7 +66,7 @@ function Contact() {
         </h2>
 
         <p className="contact__sub">
-          Open to Web3 collaborations, open source, and good conversations.
+          Open to AI collaborations, open source, and good conversations.
         </p>
 
         <ul className="contact__channels">

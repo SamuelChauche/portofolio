@@ -25,3 +25,5 @@ dist-ssr
 .env
 
 .claude
+.gstack/
+bun.lock

@@ -8,7 +8,7 @@ function Footer() {
       <div className="footer__inner">
         <div className="footer__left">
           <span className="footer__brand">© passive-records.box</span>
-          <span className="footer__copy label">{new Date().getFullYear()} · All records on-chain</span>
+          <span className="footer__copy label">{new Date().getFullYear()} · passive-records</span>
         </div>
 
         <div className="footer__right">

@@ -30,7 +30,7 @@ function Hero() {
 
   return (
     <section id="top" className="hero field" style={{ background: bg, color: fg }}>
-      <span className="hero__kicker label">Web3 builder, portfolio 2026</span>
+      <span className="hero__kicker label">AI product engineer, portfolio 2026</span>
 
       <h1 className="hero__lockup">
         <button
@@ -44,8 +44,8 @@ function Hero() {
       </h1>
 
       <p className="hero__tagline">
-        I build <em>Web3 products</em> that turn on-chain activity into things
-        people actually use, from first click to mainnet.
+        I build <em>AI products</em> grounded in real, verifiable human context,
+        from the LLM agent to the interface around it.
       </p>
     </section>
   )

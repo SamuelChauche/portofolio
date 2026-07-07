@@ -2,7 +2,6 @@ import portrait from '../assets/portrait.jpg'
 import reactLogo from '../assets/logos/react.svg'
 import tsLogo from '../assets/logos/typescript.svg'
 import nodeLogo from '../assets/logos/nodedotjs.svg'
-import solidityLogo from '../assets/logos/solidity.svg'
 import figmaLogo from '../assets/logos/figma.svg'
 import claudeLogo from '../assets/logos/claude.svg'
 import jiraLogo from '../assets/logos/jira.svg'
@@ -17,7 +16,6 @@ const tools = [
   { name: 'React', logo: reactLogo },
   { name: 'TypeScript', logo: tsLogo },
   { name: 'Node.js', logo: nodeLogo },
-  { name: 'Solidity', logo: solidityLogo },
   { name: 'Figma', logo: figmaLogo },
   { name: 'Claude', logo: claudeLogo },
   { name: 'Jira', logo: jiraLogo },
@@ -29,9 +27,9 @@ const tools = [
 ]
 
 const milestones = [
-  "3rd place at Intuition Builder's Epoch, with GuessNet",
-  'Regular ETHGlobal hackathon builder, Cannes 2025 and 2026',
-  'Sofia live on mainnet via the Intuition Protocol accelerator',
+  'Sofia: an LLM agent over a knowledge graph you own, live in alpha',
+  'AI-native workflow: agentic coding with Claude Code, custom skills and automations',
+  'Regular hackathon builder, ETHGlobal Cannes 2025 and 2026',
   'Previously Application Support @ Billwerk+, Salesforce Ranger',
 ]
 
@@ -42,17 +40,18 @@ function Bento() {
         <div className="about__portrait field field--panel" data-reveal>
           <span className="label">About</span>
           <img src={portrait} alt="Portrait of Samuel Chauche" className="about__photo" />
-          <p className="about__name">UX designer &amp; Web3 builder</p>
+          <p className="about__name">Product designer &amp; developer</p>
           <p className="about__role">
-            I design the flows, write the copy, and ship the contracts.
+            I design the flows, write the copy, and ship the code.
           </p>
         </div>
 
         <div className="about__body field field--paper" data-reveal>
           <p className="about__lede">
-            I design Web3 products that feel obvious. Most apps ship for the demo
-            and forget the person using them, so I sweat the flows, the copy, and
-            the edge cases until it just works.
+            AI can fake almost anything. What it can&apos;t fake is human
+            feeling, and that is exactly what I design for. I work as a product
+            designer and developer, building products that carry real emotion
+            instead of just generated output.
           </p>
 
           <div className="about__block">
