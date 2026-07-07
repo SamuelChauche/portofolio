@@ -6,6 +6,7 @@ import Projects from './components/Projects'
 import PhotoReel from './components/PhotoReel'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
+import ChatWidget from './components/ChatWidget'
 import { useEffect, useState } from 'react'
 import { useReveal } from './hooks/useReveal'
 import './App.css'
@@ -25,6 +26,7 @@ const NEEDED = 1 // clicks anywhere before the page unlocks
 function App() {
   useReveal()
   const [clicks, setClicks] = useState(0)
+  const [chatOpen, setChatOpen] = useState(false)
   const locked = clicks < NEEDED
 
   // Hold the scroll until the visitor has clicked a few times.
@@ -47,7 +49,7 @@ function App() {
 
   return (
     <>
-      <Navbar />
+      <Navbar onChat={() => setChatOpen(true)} />
       <main className="stack">
         <Hero />
         <Bento />
@@ -57,6 +59,7 @@ function App() {
         <Contact />
       </main>
       <Footer />
+      <ChatWidget open={chatOpen} onClose={() => setChatOpen(false)} />
     </>
   )
 }

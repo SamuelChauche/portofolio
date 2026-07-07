@@ -50,6 +50,9 @@
   border: var(--hairline);
   transform: rotate(-15deg);
   transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), background 0.25s ease, color 0.25s ease;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
 }
 
 .contact-badge:hover {

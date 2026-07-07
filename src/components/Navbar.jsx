@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react'
 import SoundToggle from './SoundToggle'
 import './Navbar.css'
 
-function Navbar() {
+function Navbar({ onChat }) {
   const [scrolled, setScrolled] = useState(false)
 
   useEffect(() => {
@@ -18,10 +18,10 @@ function Navbar() {
         <SoundToggle />
       </nav>
 
-      <a href="#contact" className="contact-badge" aria-label="Contact me">
-        <span>Contact</span>
+      <button type="button" className="contact-badge" aria-label="Chat with me" onClick={onChat}>
+        <span>Chat with</span>
         <span>me ↗</span>
-      </a>
+      </button>
     </>
   )
 }

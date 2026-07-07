@@ -49,7 +49,7 @@ function Bento() {
         <div className="about__body field field--paper" data-reveal>
           <p className="about__lede">
             AI can fake almost anything. What it can&apos;t fake is human
-            feeling, and that is exactly what I design for. I work as a product
+            interaction, and that is exactly what I design for. I work as a product
             designer and developer, building products that carry real emotion
             instead of just generated output.
           </p>
